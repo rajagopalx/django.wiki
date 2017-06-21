@@ -45,7 +45,7 @@ DELETE  Delete a docker number <br/>
 
 ## Sellers
 
-**`All APIs are associate with logged in seller.`**
+**`All APIs are associate with logged in seller. For Ex, If we list orders, orders belong to logged in seller must shown`**
 
 **Authentication**
 
@@ -64,7 +64,7 @@ POST Logout Current User
 GET  List all orders of requested seller including packages <br/>
 POST Create single or bulk orders
 
-`/api/seller/order/<id>`
+`/api/seller/order/<order-id>`
 
 GET  Get Details of Particular Order <br/>
 PUT  Update Order Details <br/>

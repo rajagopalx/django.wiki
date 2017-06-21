@@ -2,7 +2,7 @@ Note:
 
 This is temporary and I know this is poor specification. In one or two days We will move into [swagger](http://editor.swagger.io/), [DRF-Swagger](https://github.com/marcgibbons/django-rest-swagger) for our API Specifications and Documentation Purpose.
 
-## Anybody
+## AnyOne
 
 `/api/register`
 
